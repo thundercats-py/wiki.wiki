@@ -1,7 +1,6 @@
 * Git basics [Git information](https://try.github.io/)
   * [[How to clone a repository]]
   * [[How to work with branches]]
-  * [[How to stage code]] (git add)
   * [[How to commit code]]
   * [[Generating SSH keys to use with git]]
   * [[How to push commits to github]]
