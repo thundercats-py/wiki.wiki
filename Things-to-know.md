@@ -1,5 +1,5 @@
 * Git basics [Git tutorial](https://git-scm.com/docs/gittutorial)
-* *  How to clone a repository
+ *  How to clone a repository
 * * How to work with branches
 * * How to stage code (git add)
 * * How to commit code
