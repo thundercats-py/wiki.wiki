@@ -1,6 +1,6 @@
 On github browse to the repository you want to clone.
 
-e.g. [https://github.com/thundercats-py/alien_invasion]
+e.g. [https://github.com/thundercats-py/alien_invasion](https://github.com/thundercats-py/alien_invasion)
 
 On the main page of the repository you should see a green button on the right that says Clone or download with a dropdown arrow.
 
