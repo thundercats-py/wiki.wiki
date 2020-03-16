@@ -1,6 +1,6 @@
-* [Git basics](git tutorial)
+* [Git basics](git-tutorial)
   * [Git information](https://try.github.io/)
-  * [Generating SSH keys to use with git](ssh-keys.md)
+  * [Generating SSH keys to use with git](ssh-keys)
 * Working with python
   * Installing python
   * How to install packages with pip
