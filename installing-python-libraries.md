@@ -42,7 +42,7 @@ The pip command has a number of different subcommands that can be used to manage
 installed python libraries. Here are some of the more useful examples:
 * `pip install <package_name>` will install the requested package.
   * `-U, --upgrade` will update the requested package if it's already installed.
-  * `-r, --requirement <file>` will install all the packages listed in <file>, i.e. requirements.txt
+  * `-r, --requirement <file>` will install all the packages listed in the specified file, i.e. requirements.txt
   * `-e, --editable <path>` will create an editable install of a local source package. Useful for testing changes.
 * `pip uninstall <package_name>` will remove the indicated package.
 * `pip list` will show you what packages are installed.
