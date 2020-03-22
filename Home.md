@@ -4,8 +4,8 @@
 * Working with python
   * [Installing Python](installing-python)
   * [How to create a virtual environment (venv)](venv)
-  * [The Python standard library](python-standard-library)
   * [How to install packages with pip](installing-python-libraries)
+  * [The Python standard library](python-standard-library)
 * Integrated development environments (IDEs)
   * [Atom](https://atom.io/)
   * [Visual Studio Code](https://code.visualstudio.com/)
