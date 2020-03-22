@@ -5,9 +5,9 @@ windows will be including Python by default as well.
 
 You might already have python3 installed. Try typing `python3 --version` at the
 terminal prompt and see what version comes back. The current version of python3
-is 3.8.2 as of 2020-03-22, but any version of python3 should be acceptable. Python 3.6 has some
-useful additions that are nice to have so if you have an earlier version it
-might be a good idea to try installing something newer.
+is 3.8.2 as of 2020-03-22, but any version of python3 should be acceptable.
+Python 3.6 has some useful additions that are nice to have so if you have an
+earlier version it might be a good idea to try installing something newer.
 
 ## Linux
 
@@ -18,7 +18,7 @@ phasing out now that it's reached end of life.
 Python2 is typically still mapped to the command `python` while Python3 uses the
 command `python3`. If you happen  to have more than one version of python3
 installed there might be multiple version executable binaries available. Make
-sure you use the command python3 and not python2.
+sure you use the command python3 and not python.
 
 Debian/Ubuntu/Mint:
 ```bash
