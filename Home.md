@@ -10,3 +10,5 @@
   * [Atom](https://atom.io/)
   * [Visual Studio Code](https://code.visualstudio.com/)
   * notepad++
+
+[Agendas](Agendas) for weekly meetings
