@@ -1,3 +1,12 @@
+# Installing git
+
+On Linux you can install git using your native package manager, for example:
+`apt-get install git` or `dnf install git`. On windows you should probably use
+[Git for Windows](https://gitforwindows.org). Git for windows will install some
+useful tools like a bash environment. There are some other options for using
+git on windows and you're free to use whatever works best for you.
+
+
 # Getting Started
 
 If you've never used git before you'll need to run the following two commands to configure your global user settings. If you don't do this git will complain that you can't push code up to github without first doing these steps.
